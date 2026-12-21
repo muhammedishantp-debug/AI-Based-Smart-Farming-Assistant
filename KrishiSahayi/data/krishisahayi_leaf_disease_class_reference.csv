@@ -1,0 +1,33 @@
+crop,disease_label,source_class_or_note,status
+banana,healthy,BananaLSD (planned; verify exact class folder name),planned
+banana,sigatoka,BananaLSD (planned; verify exact class folder name),planned
+banana,cordana,BananaLSD (planned; verify exact class folder name),planned
+banana,pestalotiopsis,BananaLSD (planned; verify exact class folder name),planned
+rice,healthy,Rice dataset (planned; verify available class),planned
+rice,bacterial_leaf_blight,Rice dataset (planned; verify exact class folder name),planned
+rice,leaf_blast,Rice dataset (planned; verify exact class folder name),planned
+rice,brown_spot,Rice dataset (planned; verify exact class folder name),planned
+rice,tungro,Rice dataset (planned; verify exact class folder name),planned
+tomato,bacterial_spot,PlantVillage: Tomato___Bacterial_spot,published class
+tomato,early_blight,PlantVillage: Tomato___Early_blight,published class
+tomato,late_blight,PlantVillage: Tomato___Late_blight,published class
+tomato,leaf_mold,PlantVillage: Tomato___Leaf_Mold,published class
+tomato,septoria_leaf_spot,PlantVillage: Tomato___Septoria_leaf_spot,published class
+tomato,spider_mites,PlantVillage: Tomato___Spider_mites Two-spotted_spider_mite,published class
+tomato,target_spot,PlantVillage: Tomato___Target_Spot,published class
+tomato,yellow_leaf_curl_virus,PlantVillage: Tomato___Tomato_Yellow_Leaf_Curl_Virus,published class
+tomato,mosaic_virus,PlantVillage: Tomato___Tomato_mosaic_virus,published class
+tomato,healthy,PlantVillage: Tomato___healthy,published class
+potato,early_blight,PlantVillage: Potato___Early_blight,published class
+potato,late_blight,PlantVillage: Potato___Late_blight,published class
+potato,healthy,PlantVillage: Potato___healthy,published class
+maize,cercospora_gray_leaf_spot,PlantVillage: Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,published class
+maize,common_rust,PlantVillage: Corn_(maize)___Common_rust_,published class
+maize,northern_leaf_blight,PlantVillage: Corn_(maize)___Northern_Leaf_Blight,published class
+maize,healthy,PlantVillage: Corn_(maize)___healthy,published class
+capsicum,bacterial_spot,"PlantVillage: Pepper,_bell___Bacterial_spot",published class
+capsicum,healthy,"PlantVillage: Pepper,_bell___healthy",published class
+grapes,black_rot,PlantVillage: Grape___Black_rot,published class
+grapes,esca_black_measles,PlantVillage: Grape___Esca_(Black_Measles),published class
+grapes,leaf_blight,PlantVillage: Grape___Leaf_blight_(Isariopsis_Leaf_Spot),published class
+grapes,healthy,PlantVillage: Grape___healthy,published class
